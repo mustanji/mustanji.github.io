@@ -39,7 +39,7 @@ document.body.insertAdjacentHTML("beforeend", `
     <div><div class="buybar__name">Mustanji · Douchette portable</div><div class="buybar__sub">Bientôt disponible, -15 % pour les inscrits</div></div>
     <a class="btn" href="#attente" tabindex="-1">M'alerter</a>
   </div></div>
-  <div class="mock-flag">Maquette</div>`);
+  `);
 
 // Barre d'achat : visible une fois le formulaire principal sorti de l'écran
 (() => {
