@@ -47,7 +47,8 @@ img{max-width:100%;display:block}
 header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.78);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
 @media (prefers-reduced-transparency:reduce){header.site{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
 header.site .page{display:flex;align-items:center;justify-content:space-between;height:52px}
-.logo{font:600 21px var(--font);letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
+.logo{display:inline-flex;align-items:center;text-decoration:none}
+.logo img{height:40px;width:auto;display:block}
 .logo span{color:var(--accent)}
 nav.main{display:flex;gap:32px}
 nav.main a{text-decoration:none;font-size:14px;color:var(--ink);opacity:.85;padding:12px 0}
@@ -228,7 +229,7 @@ footer .legal{margin-top:16px}
   /* barre d'annonce et en-tête plus compacts */
   .announce{font-size:12.5px;padding:8px 12px}
   header.site .page{height:48px}
-  .logo{font-size:19px}
+  .logo img{height:34px}
 
   /* héros */
   .hero{padding-top:36px}
