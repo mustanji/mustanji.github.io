@@ -48,7 +48,7 @@ header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.78);-w
 @media (prefers-reduced-transparency:reduce){header.site{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
 header.site .page{display:flex;align-items:center;justify-content:space-between;height:52px}
 .logo{display:inline-flex;align-items:center;text-decoration:none}
-.logo img{height:40px;width:auto;display:block}
+.logo img{height:30px;width:auto;display:block}
 .logo span{color:var(--accent)}
 nav.main{display:flex;gap:32px}
 nav.main a{text-decoration:none;font-size:14px;color:var(--ink);opacity:.85;padding:12px 0}
@@ -229,7 +229,7 @@ footer .legal{margin-top:16px}
   /* barre d'annonce et en-tête plus compacts */
   .announce{font-size:12.5px;padding:8px 12px}
   header.site .page{height:48px}
-  .logo img{height:34px}
+  .logo img{height:26px}
 
   /* héros */
   .hero{padding-top:36px}

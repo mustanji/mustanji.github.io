@@ -18,7 +18,7 @@ document.body.insertAdjacentHTML("afterbegin", `
   <div class="announce">Bientôt disponible. <a href="produit.html#attente">Inscris-toi pour recevoir -15 % ›</a></div>
   <header class="site"><div class="page">
     <button class="icon-btn burger" aria-label="Menu" aria-expanded="false" onclick="const n=document.querySelector('nav.main');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7h14M3 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-    <a class="logo" href="index.html" aria-label="Mustanji, accueil"><img src="images/logo-mustanji.png" alt="Mustanji" width="55" height="40"></a>
+    <a class="logo" href="index.html" aria-label="Mustanji, accueil"><img src="images/logo-mustanji.png" alt="Mustanji" width="135" height="30"></a>
     <nav class="main" aria-label="Navigation principale">
       <a href="index.html">Accueil</a><a href="produit.html">La douchette</a>
       <a href="index.html#faq">FAQ</a><a href="#">Conseils</a><a href="#">Contact</a>
@@ -29,7 +29,7 @@ document.body.insertAdjacentHTML("afterbegin", `
 document.body.insertAdjacentHTML("beforeend", `
   <footer class="site"><div class="page">
     <div class="grid">
-      <div><img src="images/logo-mustanji.png" alt="Mustanji" width="55" height="40" style="display:block;margin-bottom:6px"><p style="margin-top:8px;max-width:340px">La douchette portable électrique qui te suit partout : au travail, à la fac, en voyage et pour la Omra.</p></div>
+      <div><img src="images/logo-mustanji.png" alt="Mustanji" width="135" height="30" style="display:block;margin-bottom:8px"><p style="margin-top:8px;max-width:340px">La douchette portable électrique qui te suit partout : au travail, à la fac, en voyage et pour la Omra.</p></div>
       <div><strong>Infos</strong><ul><li><a href="#">Livraison et retours</a></li><li><a href="#">Notre histoire</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="#">Contact</a></li></ul></div>
       <div><strong>Légal</strong><ul><li><a href="#">CGV</a></li><li><a href="#">Confidentialité</a></li><li><a href="#">Remboursement</a></li><li><a href="#">Mentions légales</a></li></ul></div>
     </div>
